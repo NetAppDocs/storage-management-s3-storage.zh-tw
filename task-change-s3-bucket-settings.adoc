@@ -31,6 +31,7 @@ image:screenshot-edit-amazon-s3-bucket.png["此螢幕截圖顯示如何選擇「
 
 
 
+[[change-the-versioning-setting]]
 == 更改版本控制設定
 
 版本控制可讓您在儲存桶中保留物件的多個版本，以便您可以還原意外刪除或覆寫的物件。當將來的物件新增至儲存桶時，您可以變更其版本控制設定。更改版本控制設定不會改變現有物件的值。
@@ -43,6 +44,7 @@ image:screenshot-amazon-s3-versioning.png["顯示如何變更儲存桶的版本�
 
 
 
+[[add-or-change-tags-for-objects-in-the-bucket]]
 == 新增或變更儲存桶中物件的標籤
 
 標籤是可用於將資源分組以識別應用程式、環境、區域、雲端提供者等的元資料。標籤由標籤鍵和標籤值組成。您可以為儲存桶新增標籤，以便在將物件新增至儲存桶時將標籤套用至物件。您也可以變更和刪除標籤和標籤值。
@@ -55,6 +57,7 @@ image:screenshot-amazon-s3-tags.png["顯示如何為儲存桶新增標籤鍵/值
 
 
 
+[[change-the-encryption-setting]]
 == 更改加密設定
 
 伺服器端加密可讓您在 Amazon S3 目標處加密資料。 Amazon S3 將資料寫入磁碟時在物件層級加密您的數據，並在您存取資料時為您解密。當將來的物件新增至儲存桶時，您可以變更所使用的加密設定。

@@ -18,10 +18,12 @@ summary: 了解NetApp Console中 Amazon S3 儲存空間的新功能。
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP現在是NetApp Console
 
 NetApp Console建立在增強和重組的BlueXP基礎之上，可在企業級內部和雲端環境中集中管理NetApp儲存和NetApp Data Services，提供即時洞察、更快的工作流程和簡化的管理，並且高度安全且合規。
@@ -30,10 +32,12 @@ NetApp Console建立在增強和重組的BlueXP基礎之上，可在企業級內
 
 
 
+[[05-march-2023]]
 == 2023年3月5日
 
 
 
+[[ability-to-add-new-buckets-from-bluexp]]
 === 能夠從BlueXP新增儲存桶
 
 您已經能夠在BlueXP Canvas 上查看 Amazon S3 儲存桶很長一段時間了。現在您可以直接從BlueXP新增新的儲存桶並變更現有儲存桶的屬性。 https://docs.netapp.com/us-en/storage-management-s3-storage/task-add-s3-bucket.html["了解如何新增的 Amazon S3 儲存桶"] 。

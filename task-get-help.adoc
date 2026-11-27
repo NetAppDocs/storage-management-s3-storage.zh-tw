@@ -7,173 +7,151 @@ summary: 'NetApp以多種方式為NetApp Console提供支援。全天候提供�
 = 獲取協助
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
-需要進行支援註冊才能獲得針對NetApp Console及其儲存解決方案和資料服務的技術支援。還需要支援註冊才能啟用Cloud Volumes ONTAP系統的關鍵工作流程。
+NetApp 以多種方式為 NetApp Console 及其雲端服務提供支援。全年無休提供豐富的免費自助支援選項，例如知識庫 （KB） 文章和社群論壇。您的支援註冊包含透過網路開立工單的遠端技術支援。
 
-註冊支援並不能使NetApp獲得雲端提供者文件服務的支援。有關雲端提供者文件服務、其基礎設施或使用該服務的任何解決方案的技術支持，請參閱該產品文件中的「取得協助」。
+
+
+[[get-support-for-a-cloud-provider-file-service]]
+== 取得雲端供應商檔案服務的支援
+
+如需雲端供應商檔案服務、其基礎架構或使用該服務之任何解決方案的相關技術支援，請參閱該產品的說明文件。
 
 * link:https://docs.netapp.com/us-en/storage-management-fsx-ontap/start/concept-fsx-aws.html#getting-help["適用於ONTAP 的Amazon FSx"^]
 * link:https://docs.netapp.com/us-en/storage-management-azure-netapp-files/concept-azure-netapp-files.html#getting-help["Azure NetApp Files"^]
 * link:https://docs.netapp.com/us-en/storage-management-google-cloud-netapp-volumes/concept-gcnv.html#getting-help["Google Cloud NetApp Volumes"^]
 
 
+若要獲得針對 NetApp 及其儲存解決方案和資料服務的特定技術支援，請使用下面描述的支援選項。
 
 
-== 支援註冊概述
 
-啟動支持權利的註冊方式有兩種：
+[[use-self-support-options]]
+== 使用自助選項
 
-* 註冊您的NetApp Console帳戶序號（您的 20 位元 960xxxxxxxxx 序號位於控制台中的「支援資源」頁面上）。
+這些選項全天候 24 小時、每週 7 天免費提供：
+
+* 文件
 +
-這可作為控制台內任何服務的單一支援訂閱 ID。每個控制台帳戶都必須註冊。
+您目前正在檢視的 NetApp Console 文件。
 
-* 在您的雲端供應商市場中註冊與訂閱相關的Cloud Volumes ONTAP序號（這些是 20 位元 909201xxxxxxxx 序號）。
+* https://kb.netapp.com/Cloud/BlueXP["知識庫"^]
 +
-這些序號通常稱為_PAYGO 序號_，由NetApp Console在Cloud Volumes ONTAP部署時產生。
+搜尋 NetApp 知識庫，尋找有助於疑難排解問題的文章。
+
+* http://community.netapp.com/["社群"^]
++
+加入 NetApp Console 社群，參與現有討論或建立新討論。
 
 
 
-註冊兩種類型的序號可以實現開立支援票和自動產生案例等功能。透過將NetApp支援網站 (NSS) 帳戶新增至控制台即可完成註冊，如下所述。
 
 
+[[create-a-case-with-netapp-support]]
+== 建立 NetApp 支援案例
 
-== 註冊NetApp Console以取得NetApp支持
+除了上述自助支援選項外，您可以在啟動支援後與 NetApp 支援專家合作解決任何問題。
 
-要註冊支援並啟動支援權利，您的NetApp Console帳戶中的一名使用者必須將NetApp支援網站帳戶與其控制台登入名稱關聯。如何註冊NetApp支援取決於您是否已經擁有NetApp支援網站 (NSS) 帳號。
+.開始之前
+* 若要使用「建立案例」功能，您必須先將 NetApp 支援網站憑證與 Console 登入資訊關聯 https://docs.netapp.com/us-en/bluexp-setup-admin/task-manage-user-credentials.html["了解如何管理與您的 Console 登入相關的認證資料"^]。
+* 如果您要為具有序號的 ONTAP 系統開立案例，則您的 NSS 帳戶必須與該系統的序號關聯。
 
-
-
-=== 擁有 NSS 帳戶的現有客戶
-
-如果您是擁有 NSS 帳戶的NetApp客戶，只需透過控制台註冊即可獲得支援。
 
 .步驟
-. 選擇“*管理*”>“*憑證*”。
-. 選擇*使用者憑證*。
-. 選擇*新增 NSS 憑證*並依照NetApp支援網站 (NSS) 驗證提示進行操作。
-. 若要確認註冊過程是否成功，請選擇「幫助」圖標，然後選擇「*支援*」。
+. 在 NetApp Console 中，選取 *說明 > 支援*。
+. 在「資源」頁面上，選擇「技術支援」下的可用選項之一：
 +
-*資源*頁面應顯示您的控制台帳戶已註冊以獲得支援。
+.. 如果您想透過電話與我們聯繫，請選擇「致電」。您將被引導至 netapp.com 上的頁面，該頁面列出您可以撥打的電話號碼。
+.. 選擇「建立案例」以向 NetApp 支援專家開啟工單：
++
+*** *服務*：選擇與問題相關的服務。例如，當問題具體涉及 Console 內的工作流程或功能的技術支援問題時，請選擇 *NetApp Console*。
+*** *系統*：如果適用於儲存設備，請選擇 *Cloud Volumes ONTAP* 或 *內部部署*，然後選擇相關的工作環境。
++
+系統清單位於 Console 組織和您在頂部橫幅中選擇的 Console 代理程式的範圍內。
+
+*** *案例優先順序*：選擇案例的優先順序，可以是低、中、高或關鍵。
++
+若要深入瞭解這些優先順序的詳細資訊，請將滑鼠懸停在欄位名稱旁邊的資訊圖示上。
+
+*** *問題執行摘要*：請詳細描述您的問題，包括任何適用的錯誤訊息或您執行的疑難排解步驟。
+*** *其他電子郵件地址*：如果您想讓其他人知悉此問題，請輸入其他電子郵件地址。
+*** *附件（選購）*：一次最多可上傳五個附件。
++
+每個檔案的大小限制為 25 MB。支援的檔案副檔名有：txt、log、pdf、jpg/jpeg、rtf、doc/docx、xls/xlsx 和 csv。
+
+
+
+
 
 +
-請注意，如果其他控制台使用者尚未將NetApp支援網站帳戶與其登入名稱關聯，他們將看不到相同的支援註冊狀態。但是，這並不意味著您的帳戶沒有註冊支援。只要組織中的一名使用者遵循了這些步驟，您的帳戶就已註冊。
-
-
-
-
-
-=== 現有客戶但沒有 NSS 帳戶
-
-如果您是現有的NetApp客戶，擁有現有授權和序號但沒有 NSS 帳戶，則需要建立 NSS 帳戶並將其與您的控制台登入關聯。
-
-.步驟
-. 透過完成以下操作建立NetApp支援網站帳戶 https://mysupport.netapp.com/site/user/registration["NetApp支援網站使用者註冊表"^]
-+
-.. 請務必選擇適當的使用者級別，通常為* NetApp客戶/最終使用者*。
-.. 請務必複製上面用於序號欄位的控制台帳戶序號（960xxxx）。這將加快帳戶處理速度。
-
-
-. 完成以下步驟，將您的新 NSS 帳戶與您的控制台登入名稱關聯<<擁有 NSS 帳戶的現有客戶>>。
-
-
-
-
-=== NetApp全新產品
-
-如果您是NetApp新使用者且沒有 NSS 帳戶，請依照下列步驟操作。
-
-.步驟
-. 在控制台的右上角，選擇「幫助」圖標，然後選擇「*支援*」。
-. 從支援註冊頁面找到您的帳戶 ID 序號。
-+
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-family/main/media/screenshot-serial-number.png["幫助選單的螢幕截圖，其中支援是第一個選項"]
-
-. 導航至 https://register.netapp.com["NetApp 的支援註冊網站"^]並選擇*我不是註冊的NetApp客戶*。
-. 填寫必填欄位（帶有紅色星號的欄位）。
-. 在*產品線*欄位中，選擇*雲端管理員*，然後選擇適用的計費提供者。
-. 從上面的步驟 2 複製您的帳戶序號，完成安全性檢查，然後確認您已閱讀 NetApp 的全球資料隱私政策。
-+
-一封電子郵件會立即發送到提供的郵箱以完成此安全交易。如果幾分鐘內沒有收到驗證電子郵件，請務必檢查您的垃圾郵件資料夾。
-
-. 從電子郵件中確認操作。
-+
-確認向NetApp提交您的請求並建議您建立NetApp支援網站帳戶。
-
-. 透過完成以下操作建立NetApp支援網站帳戶 https://mysupport.netapp.com/site/user/registration["NetApp支援網站使用者註冊表"^]
-+
-.. 請務必選擇適當的使用者級別，通常為* NetApp客戶/最終使用者*。
-.. 請務必複製上面用於序號欄位的帳戶序號（960xxxx）。這將加快處理速度。
-
+image:screenshot-create-case.png["這是「建立案例」表單的快照，您可以透過該表單向 NetApp 支援部門建立案例。"]
 
 
 
 .完成後
-NetApp應該在過程中與您聯繫。這是針對新用戶的一次性入職培訓。
+螢幕上會彈出一個窗口，顯示您的支援案例編號。NetApp 支援專員將審查您的案例，並儘快與您聯繫。
 
-擁有NetApp支援網站帳號後，請依照下列步驟將該帳號與您的控制台登入關聯<<擁有 NSS 帳戶的現有客戶>>。
+若要查看您的支援案例歷史記錄，您可以選擇 *Settings > Timeline*，然後尋找名為「create support case」的行動。最右側的按鈕可讓您展開該行動以查看詳細資訊。
+
+建立案例時，您可能會遇到以下錯誤訊息：
+
+「您無權針對所選服務建立案例。」
+
+此錯誤可能表示 NSS 帳戶及其關聯的註冊公司，與 NetApp Console 帳戶序號（例如960xxxx）或工作環境序號對應的註冊公司不一致。您可以透過下列其中一種方式尋求協助：
+
+* 提交非技術性案例，請至 https://mysupport.netapp.com/site/help[]
 
 
 
-== 關聯 NSS 憑證以獲得Cloud Volumes ONTAP支持
 
-需要將NetApp支援網站憑證與您的控制台帳戶關聯，才能為Cloud Volumes ONTAP啟用以下關鍵工作流程：
+[[manage-your-support-cases]]
+== 管理您的支援案例
 
-* 註冊即用即付Cloud Volumes ONTAP系統以獲得支持
+您可以直接透過 Console 查看和管理正在進行和已解決的支援案例。您可以管理與您的 NSS 帳戶和公司關聯的案例。
+
+請注意以下事項：
+
+* 頁面頂端的案例管理儀表板提供兩種檢視：
 +
-需要提供您的 NSS 帳戶才能啟動對您的系統的支援並獲得NetApp技術支援資源的存取權限。
+** 左側檢視顯示您提供的使用者 NSS 帳戶在過去 3 個月內開啟的案例總數。
+** 右側檢視顯示過去 3 個月內，根據您的使用者 NSS 帳戶，您公司層級開立的案件總數。
 
-* 自帶授權 (BYOL) 時部署Cloud Volumes ONTAP
+
 +
-需要提供您的 NSS 帳戶，以便控制台可以上傳您的許可證金鑰並啟用您購買的期限的訂閱。這包括期限續訂的自動更新。
+表格中的結果反映了與您選擇的檢視相關的案例。
 
-* 將Cloud Volumes ONTAP軟體升級至最新版本
+* 您可以新增或移除感興趣的欄，也可以篩選諸如「優先順序」和「狀態」等欄的內容。其他欄位僅提供排序功能。
++
+請查看以下步驟以了解更多詳情。
 
-
-將 NSS 憑證與您的NetApp Console帳戶關聯與將 NSS 帳戶與控制台使用者登入相關聯。
-
-這些 NSS 憑證與您的特定控制台帳戶 ID 相關聯。屬於控制台組織的使用者可以從*支援 > NSS 管理*存取這些憑證。
-
-* 如果您有客戶級帳戶，則可以新增一個或多個 NSS 帳戶。
-* 如果您有合作夥伴或經銷商帳戶，則可以新增一個或多個 NSS 帳戶，但不能與客戶級帳戶一起新增。
+* 在每個案件層級，我們提供更新案件備註或結案尚未處於「已結案」或「待結案」狀態的案件的功能。
 
 
 .步驟
-. 在控制台的右上角，選擇「幫助」圖標，然後選擇「*支援*」。
+. 在 NetApp Console 中，選取 *說明 > 支援*。
+. 選擇 *Case Management* ，如果系統提示，請將您的 NSS 帳戶新增至 Console 。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/bluexp-family/main/media/screenshot-help-support.png["幫助選單的螢幕截圖，其中支援是第一個選項"]
+* 案例管理 * 頁面顯示與您的 Console 使用者帳戶相關聯的 NSS 帳戶相關的未結案例。這與顯示在 *NSS 管理*頁面頂端的 NSS 帳戶相同。
 
-. 選擇*NSS 管理 > 新增 NSS 帳號*。
-. 當出現提示時，選擇「*繼續*」以重新導向至 Microsoft 登入頁面。
+. 您可以選擇修改表格中顯示的資訊：
 +
-NetApp使用 Microsoft Entra ID 作為特定於支援和授權的身份驗證服務的身份提供者。
+** 在「組織案例」下，選擇「檢視」以檢視與貴公司相關的所有案例。
+** 您可以選擇確切的日期範圍或選擇不同的時間範圍來修改日期範圍。
+** 篩選各列的內容。
+** 選取 image:icon-table-columns.png["表格中出現的加號圖示"]，然後選擇要顯示的欄，即可變更表格中顯示的欄。
 
-. 在登入頁面，提供您的NetApp支援網站註冊的電子郵件地址和密碼以執行驗證程序。
-+
-這些操作使控制台能夠使用您的 NSS 帳戶進行許可證下載、軟體升級驗證和未來支援註冊等操作。
 
+. 透過選取 image:icon-table-action.png["表格最後一列出現的一個有三個點的圖示"] 並選取其中一個可用選項來管理現有案例：
 +
-請注意以下事項：
+** *檢視案例*：檢視特定案例的完整詳細資訊。
+** *更新案例記錄*：提供有關您問題的更多詳細資料，或選擇 *Upload files* 以附加最多五個檔案。
++
+每個檔案的大小限制為 25 MB。支援的檔案副檔名有：txt、log、pdf、jpg/jpeg、rtf、doc/docx、xls/xlsx 和 csv。
 
-+
-** NSS 帳戶必須是客戶級帳戶（不是訪客或臨時帳戶）。您可以擁有多個客戶級 NSS 帳戶。
-** 如果該帳戶是合作夥伴等級帳戶，則只能有一個 NSS 帳戶。如果您嘗試新增客戶級 NSS 帳戶且合作夥伴級帳戶已存在，您將收到以下錯誤訊息：
-+
-“此帳戶不允許使用 NSS 客戶類型，因為已經存在不同類型的 NSS 用戶。”
-
-+
-如果您已有客戶級 NSS 帳戶並嘗試新增合作夥伴級帳戶，情況也是如此。
-
-** 成功登入後， NetApp將儲存 NSS 使用者名稱。
-+
-這是系統產生的映射到您的電子郵件的 ID。在*NSS 管理*頁面上，您可以顯示來自image:https://raw.githubusercontent.com/NetAppDocs/bluexp-family/main/media/icon-nss-menu.png["三個水平點的圖標"]菜單。
-
-** 如果您需要刷新登入憑證令牌，還有一個*更新憑證*選項image:https://raw.githubusercontent.com/NetAppDocs/bluexp-family/main/media/icon-nss-menu.png["三個水平點的圖標"]菜單。
-+
-使用此選項會提示您再次登入。請注意，這些帳戶的令牌將在 90 天後過期。我們將發布通知來提醒您此事。
-
+** *結案*：提供有關您結案原因的詳細資訊，然後選擇 *結案*。
 
 
 
